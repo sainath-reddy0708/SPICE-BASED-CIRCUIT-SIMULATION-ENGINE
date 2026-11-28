@@ -1,0 +1,18 @@
+
+====================================
+ SPICE-Based Circuit Simulation Engine
+====================================
+
+Circuit loaded successfully.
+Components: 3
+Nodes: 2
+
+========== SIMULATION RESULTS ==========
+Voltage at node N1 = 10.0000 V
+Voltage at node N2 = 6.6667 V
+
+Voltage Source Currents:
+Voltage Source 1 Current = -0.0033 A
+========================================
+
+Simulation completed successfully.
