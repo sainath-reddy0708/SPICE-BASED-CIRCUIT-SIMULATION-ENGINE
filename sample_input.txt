@@ -1,0 +1,7 @@
+
+* SPICE-Based Circuit Simulation Engine
+* Simple DC Voltage Divider Circuit
+
+V1 N1 0 10
+R1 N1 N2 1000
+R2 N2 0 2000
