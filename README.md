@@ -33,17 +33,29 @@ to calculate node voltages and voltage source currents.
 
 ## Repository Structure
 
-```text
 SPICE-Based-Circuit-Simulation-Engine/
+│
 ├── src/
+│   ├── main.cpp
+│   ├── algorithm.cpp
+│   └── utilities.cpp
+│
 ├── include/
+│   └── project.h
+│
 ├── tests/
+│   └── test.cpp
+│
 ├── data/
+│   ├── sample_input.txt
+│   └── sample_output.txt
+│
 ├── docs/
+│   └── working_principle.md
+│
 ├── README.md
 ├── Makefile
 └── LICENSE
-```
 
 ## Compilation
 
